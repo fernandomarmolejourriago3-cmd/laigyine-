@@ -356,7 +356,6 @@ button:disabled { background: #b9a8af; cursor: not-allowed; transform: none; box
 
             <label for="correo">
 
-                <span class="obligatorio">*</span>
                 CORREO ELECTRÓNICO
 
             </label>
@@ -365,8 +364,7 @@ button:disabled { background: #b9a8af; cursor: not-allowed; transform: none; box
                 type="email"
                 id="correo"
                 placeholder="Ej.: nombre@correo.com"
-                autocomplete="email"
-                required>
+                autocomplete="email">
 
         </div>
 
@@ -465,8 +463,7 @@ async function enviarCita() {
         !fecha ||
         !hora ||
         !responsable ||
-        !tarea ||
-        !correo
+        !tarea
     ) {
 
         mensaje.className =
@@ -480,7 +477,7 @@ async function enviarCita() {
     }
 
     const campoCorreo = document.getElementById("correo");
-    if (!campoCorreo.checkValidity()) {
+    if (correo && !campoCorreo.checkValidity()) {
         mensaje.className = "error";
         mensaje.innerHTML = "⚠️ Ingrese un correo electrónico válido.";
         campoCorreo.focus();
