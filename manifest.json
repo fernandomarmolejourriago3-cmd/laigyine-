@@ -1,7 +1,7 @@
 {
   "id": "./",
   "name": "Reserva tu momento de belleza",
-  "short_name": "Citas Belleza",
+  "short_name": "Citas App",
   "description": "Agenda tu cita y disfruta de un cuidado especial para tus manos.",
   "lang": "es-CO",
   "start_url": "./index.html",
