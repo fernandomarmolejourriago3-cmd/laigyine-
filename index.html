@@ -5,6 +5,12 @@
 
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#351b29">
+<meta name="description" content="Agenda tu cita y disfruta de un cuidado especial para tus manos.">
+<link rel="manifest" href="./manifest.json">
+<link rel="apple-touch-icon" href="./icons/icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
 
 <title>Agende Cita</title>
 
@@ -652,6 +658,17 @@ async function enviarCita() {
 
 </script>
 
+
+
+<script>
+// Registro del Service Worker para habilitar la instalación y el uso básico sin conexión.
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./service-worker.js")
+      .catch(error => console.error("No se pudo registrar el Service Worker:", error));
+  });
+}
+</script>
 
 </body>
 
